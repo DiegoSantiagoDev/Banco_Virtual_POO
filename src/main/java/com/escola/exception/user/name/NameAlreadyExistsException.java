@@ -1,4 +1,4 @@
-package com.escola.exception;
+package com.escola.exception.user.name;
 
 public class NameAlreadyExistsException extends RuntimeException {
     public NameAlreadyExistsException(String message) {
