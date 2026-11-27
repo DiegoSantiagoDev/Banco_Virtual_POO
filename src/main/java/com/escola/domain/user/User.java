@@ -1,7 +1,7 @@
-package com.escola.domain;
+package com.escola.domain.user;
 
-import com.escola.exception.user.balance.BalanceNotNullException;
-import com.escola.exception.user.balance.NegativeInitialBalanceException;
+import com.escola.exception.balance.BalanceNotNullException;
+import com.escola.exception.balance.NegativeInitialBalanceException;
 import com.escola.exception.user.name.InvalidNameSizeException;
 import com.escola.exception.user.name.NonExistentNameException;
 

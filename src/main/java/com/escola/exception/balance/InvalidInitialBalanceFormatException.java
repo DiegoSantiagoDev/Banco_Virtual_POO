@@ -1,4 +1,4 @@
-package com.escola.exception.user.balance;
+package com.escola.exception.balance;
 
 public class InvalidInitialBalanceFormatException
         extends RuntimeException {

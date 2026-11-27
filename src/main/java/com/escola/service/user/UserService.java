@@ -1,9 +1,9 @@
-package com.escola.service;
+package com.escola.service.user;
 
-import com.escola.domain.User;
-import com.escola.exception.user.balance.BalanceNotNullException;
-import com.escola.exception.user.balance.InitialBalanceLimitException;
-import com.escola.exception.user.balance.NegativeInitialBalanceException;
+import com.escola.domain.user.User;
+import com.escola.exception.balance.BalanceNotNullException;
+import com.escola.exception.balance.InitialBalanceLimitException;
+import com.escola.exception.balance.NegativeInitialBalanceException;
 import com.escola.exception.user.name.NameAlreadyExistsException;
 import com.escola.exception.user.name.NonExistentNameException;
 import com.escola.repository.UserRepository;

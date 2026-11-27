@@ -1,6 +1,6 @@
 package com.escola.repository;
 
-import com.escola.domain.User;
+import com.escola.domain.user.User;
 
 import java.util.ArrayList;
 import java.util.List;

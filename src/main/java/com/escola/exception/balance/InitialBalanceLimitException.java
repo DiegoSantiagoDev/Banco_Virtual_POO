@@ -1,9 +1,10 @@
-package com.escola.exception.user.balance;
+package com.escola.exception.balance;
 
 public class InitialBalanceLimitException
         extends RuntimeException {
 
     public InitialBalanceLimitException(String message) {
+
         super(message);
     }
 }

@@ -1,14 +1,13 @@
-package com.escola.input;
+package com.escola.input.user;
 
-import com.escola.exception.user.balance.InitialBalanceRequiredException;
-import com.escola.exception.user.balance.InvalidInitialBalanceFormatException;
+import com.escola.exception.balance.InitialBalanceRequiredException;
+import com.escola.exception.balance.InvalidInitialBalanceFormatException;
 
 import java.math.BigDecimal;
 
 public class InputValidationInitialBalance {
 
     private InputValidationInitialBalance() {
-
     }
 
     public static BigDecimal parseInitialBalance(

@@ -1,8 +1,8 @@
 package com.escola;
 
-import com.escola.controller.UserController;
+import com.escola.controller.user.UserController;
 import com.escola.repository.UserRepository;
-import com.escola.service.UserService;
+import com.escola.service.user.UserService;
 
 import java.util.Scanner;
 
